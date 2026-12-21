@@ -1,59 +1,171 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>プライバシーポリシー - スナップスカウター</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — SnapScouter (スナップスカウター)</title>
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", sans-serif; line-height: 1.75; color: #1e293b; max-width: 780px; margin: 0 auto; padding: 24px 18px 48px; background: #f8fafc; }
-    h1 { font-size: 1.55rem; color: #0f172a; border-bottom: 2px solid #cbd5e1; padding-bottom: 8px; }
-    h2 { font-size: 1.15rem; color: #0f172a; margin-top: 28px; }
-    .meta { color: #475569; font-size: 0.92rem; margin-bottom: 20px; }
-    a { color: #2563eb; }
+    :root {
+      --bg: #070b18;
+      --card: #0e162c;
+      --border: #24384a;
+      --accent: #29e3ff;
+      --mint: #34eab9;
+      --text: #e8f1ff;
+      --muted: #9eb7d8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 64px;
+      background: radial-gradient(circle at top, #10203a 0%, var(--bg) 60%);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+      line-height: 1.75;
+    }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px 28px;
+      box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45);
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 1.7rem;
+      color: #ffffff;
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 12px;
+    }
+    h2 {
+      margin-top: 2rem;
+      font-size: 1.35rem;
+      color: var(--accent);
+    }
+    h3 {
+      margin-top: 1.4rem;
+      font-size: 1.05rem;
+      color: #bfeaff;
+    }
+    .meta {
+      background: rgba(41, 227, 255, 0.08);
+      border-left: 3px solid var(--accent);
+      padding: 12px 16px;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+    .lang-nav {
+      margin-top: 8px;
+      font-size: 0.9rem;
+    }
+    ol, ul { padding-left: 1.4rem; }
     li { margin-bottom: 10px; }
+    code {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-size: 0.92em;
+      color: var(--mint);
+    }
+    a { color: var(--accent); }
+    hr {
+      border: none;
+      border-top: 1px solid rgba(158, 183, 216, 0.25);
+      margin: 2.5rem 0;
+    }
   </style>
 </head>
 <body>
-  <h1>スナップスカウター プライバシーポリシー・利用上の注意</h1>
-  <div class="meta">
-    最終改定日: 2026年12月21日<br>
-    開発者: tocoon ／ お問い合わせ: <a href="mailto:tadaodev@gmail.com">tadaodev@gmail.com</a>
-  </div>
+  <main>
+    <h1>プライバシーポリシー / Privacy Policy</h1>
+    <div class="meta">
+      <div><strong>アプリ名 / Application:</strong> スナップスカウター（SnapScouter）</div>
+      <div><strong>開発者 / Developer:</strong> tocoon（運営：TadaoDev）</div>
+      <div><strong>お問い合わせ / Contact:</strong> <a href="mailto:tadaodev@gmail.com">tadaodev@gmail.com</a></div>
+      <div><strong>最終更新日 / Last Updated:</strong> 2026-12-22</div>
+      <div class="lang-nav"><a href="#ja">日本語 (Japanese)</a> / <a href="#en">English</a></div>
+    </div>
 
-  <p>本プライバシーポリシー（以下「本ポリシー」）は、開発者 tocoon が提供する Android XR アプリ「スナップスカウター」（以下「本アプリ」）における利用者情報の取り扱いおよび利用上の注意を定めるものです。</p>
+    <section id="ja" lang="ja">
+      <h2>日本語 (Japanese)</h2>
+      <p>本プライバシーポリシー（以下「本ポリシー」）は、開発者 <strong>tocoon</strong>（運営：TadaoDev）が提供する Android XR アプリケーション「<strong>スナップスカウター（SnapScouter）</strong>」（以下「本アプリ」）における利用者情報の取り扱いおよび利用上の注意を定めるものです。本アプリは、アカウント登録不要・広告なしでお使いいただける買い切り型の空間検索補助アプリです。</p>
 
-  <h2>1. 取得・利用する情報と端末権限について</h2>
-  <p>本アプリは、アカウント登録不要・広告なしでお使いいただける買い切り型の空間検索補助アプリです。</p>
-  <ol>
-    <li><strong>カメラ映像・切り抜き画像・クリップボード（カメラ権限）</strong><br>
-      カメラ映像および範囲選択した切り抜き画像は、選択・位置合わせ・文字認識のため端末内でのみ処理し、開発者が管理する外部サーバーへ自動送信・収集することはありません。「共有」や外部検索アプリ連携を実行した場合のみ、ユーザーが選択した外部アプリへ画像が渡され、送信先サービスのプライバシーポリシーが適用されます。<br>
-      また、検索キーワードが入力されている状態で共有を行うと、連携先の検索欄へ貼り付けやすいようシステムクリップボードへキーワードを自動コピーします。切り抜き画像の一時キャッシュは直近の最大 2 件のみ端末内キャッシュ領域に保持し、古いファイルは順次自動削除されます。</li>
-    <li><strong>端末内文字認識（Google ML Kit 日本語 OCR）</strong><br>
-      切り抜き画像の文字読み取りはバンドル済みの端末内モデル（ML Kit 日本語 OCR）によりオフラインで動作し、画像データが外部へ送信されることはありません。ただし、ライブラリ（ML Kit / Google プレイ開発者サービス連携基盤）の動作に伴い、画像を含まない診断・運用テレメトリが Google LLC へ送信される場合があります。<br>
-      Google によるデータの取り扱いについては、<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google プライバシーポリシー</a>をご確認ください。</li>
-    <li><strong>音声データ（マイク権限）</strong><br>
-      音声によるキーワード入力時のみ使用します。開発者による音声データの保存・収集は行いません。実際の音声認識処理は端末の既定の音声認識サービス（OS 標準の SpeechRecognizer 等）へ委譲されるため、音声データの取り扱いには各サービスのプライバシーポリシーが適用されます。</li>
-    <li><strong>ハンド・ヘッドトラッキング情報</strong><br>
-      空中での範囲選択および空間ウィンドウの配置制御にのみリアルタイムで使用し、記録や外部送信は行いません。アイトラッキングや顔トラッキング等の権限は使用しません。</li>
-    <li><strong>テキスト Web 検索（内蔵 WebView）</strong><br>
-      「キーワードのみWeb検索」を実行した場合、検索クエリを Google 検索（<code>https://www.google.com/search</code>）へ送信し、アプリ内蔵の WebView で結果を表示します。表示には JavaScript・DOM ストレージおよびファーストパーティ Cookie を使用します（サードパーティ Cookie、ローカルファイルアクセス、コンテンツ URI アクセス、および非暗号化 HTTP 通信は無効にしています）。</li>
-    <li><strong>端末内に保存される設定データ</strong><br>
-      クイックキーワード、位置合わせ設定、表示距離、操作設定などのユーザー設定データは、すべてお使いの端末内（アプリ専用領域）にのみ保存されます。クラウドバックアップおよび Android 12 以降の端末間データ移行（D2D 転送）の対象から除外しています。</li>
-    <li><strong>購入・決済情報（Google Play 買い切り販売）</strong><br>
-      本アプリの購入・返金・購入状態の管理は Google Play ストアの決済システムを通じて行われます。開発者がクレジットカード番号等の決済情報を取得・保持することはありません。</li>
-  </ol>
+      <h3>1. 取得・利用する情報と端末権限について</h3>
+      <ol>
+        <li><strong>カメラ映像・切り抜き画像・クリップボード（カメラ権限）</strong><br />
+          カメラ映像および範囲選択した切り抜き画像は、選択・位置合わせ・文字認識のため端末内でのみ処理し、開発者が管理する外部サーバーへ自動送信・収集することはありません。「共有」や外部検索アプリ連携を実行した場合のみ、ユーザーが選択した外部アプリへ画像が渡され、送信先サービスのプライバシーポリシーが適用されます。<br />
+          また、検索キーワードが入力されている状態で共有を行うと、連携先の検索欄へ貼り付けやすいようシステムクリップボードへキーワードを自動コピーします。切り抜き画像の一時キャッシュは直近の最大 2 件のみ端末内キャッシュ領域に保持し、古いファイルは順次自動削除されます。</li>
+        <li><strong>端末内文字認識（Google ML Kit OCR：日本語・韓国語・ラテン文字）</strong><br />
+          切り抜き画像の文字読み取りはバンドル済みの端末内モデル（ML Kit OCR：日本語・韓国語・英語／フランス語等のラテン文字）によりオフラインで動作し、画像データが外部へ送信されることはありません。ただし、ライブラリ（ML Kit / Google Play 開発者サービス連携基盤）の動作に伴い、画像を含まない診断・運用テレメトリが Google LLC へ送信される場合があります。<br />
+          Google によるデータの取り扱いについては、<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google プライバシーポリシー</a>をご確認ください。</li>
+        <li><strong>音声データ（マイク権限）</strong><br />
+          音声によるキーワード入力時のみ使用します。開発者による音声データの保存・収集は行いません。実際の音声認識処理は端末の既定の音声認識サービス（OS 標準の <code>SpeechRecognizer</code> 等）へ委譲されるため、音声データの取り扱いには各サービスのプライバシーポリシーが適用されます。</li>
+        <li><strong>ハンド・ヘッドトラッキング情報</strong><br />
+          空中での範囲選択および空間ウィンドウの配置制御にのみリアルタイムで使用し、記録や外部送信は行いません。アイトラッキングや顔トラッキング等の権限は使用しません。</li>
+        <li><strong>テキスト Web 検索（内蔵 WebView）</strong><br />
+          「キーワードのみWeb検索」を実行した場合、検索クエリを Google 検索（<code>https://www.google.com/search</code>）へ送信し、アプリ内蔵の WebView で結果を表示します。表示には JavaScript・DOM ストレージおよびファーストパーティ Cookie を使用します（サードパーティ Cookie、ローカルファイルアクセス、コンテンツ URI アクセス、および非暗号化 HTTP 通信は無効にしています）。</li>
+        <li><strong>端末内に保存される設定データ</strong><br />
+          クイックキーワード、位置合わせ設定、表示距離、操作設定などのユーザー設定データは、すべてお使いの端末内（アプリ専用領域）にのみ保存されます。クラウドバックアップおよび Android 12 以降の端末間データ移行（D2D 転送）の対象から除外しています。</li>
+        <li><strong>購入・決済情報（Google Play 買い切り販売）</strong><br />
+          本アプリの購入・返金・購入状態の管理は Google Play ストアの決済システムを通じて行われます。開発者がクレジットカード番号等の決済情報を取得・保持することはありません。</li>
+      </ol>
 
-  <h2>2. 第三者提供について</h2>
-  <p>本アプリは、法令に基づく場合、ユーザーが自ら「共有」「外部検索アプリ連携」「テキスト Web 検索」を実行した場合、ならびに OS 標準の音声認識サービス・ML Kit・Google Play ストアがそれぞれの処理に必要な範囲で自動的に取り扱う場合を除き、利用者の個人情報を第三者へ提供しません。</p>
+      <h3>2. 第三者提供について</h3>
+      <p>本アプリは、法令に基づく場合、ユーザーが自ら「共有」「外部検索アプリ連携」「テキスト Web 検索」を実行した場合、ならびに OS 標準の音声認識サービス・ML Kit・Google Play ストアがそれぞれの処理に必要な範囲で自動的に取り扱う場合を除き、利用者の個人情報を第三者へ提供しません。</p>
 
-  <h2>3. 利用上の注意・免責事項</h2>
-  <p>本アプリは、Android XR OS、対応 XR デバイスのファームウェア、および外部の画像検索アプリ・ブラウザ・OS の共有機能の仕様に依存しています。これらのアップデートや仕様変更により、空間表示・ハンド／ヘッドトラッキング・カメラ撮影・外部連携などの<strong>一部または全部の機能が予告なく利用できなくなったり、挙動が変更されたりする場合があります</strong>。あらかじめご了承ください。</p>
-  <p>また、端末内 OCR の読み取り精度や外部検索結果の内容・正確性については保証いたしかねます。開発者は本アプリの利用により生じた損害について、法令上許容される範囲で責任を負いかねます。</p>
+      <h3>3. 利用上の注意・免責事項</h3>
+      <p>本アプリは、Android XR OS、対応 XR デバイスのファームウェア、および外部の画像検索アプリ・ブラウザ・OS の共有機能の仕様に依存しています。これらのアップデートや仕様変更により、空間表示・ハンド／ヘッドトラッキング・カメラ撮影・外部連携などの<strong>一部または全部の機能が予告なく利用できなくなったり、挙動が変更されたりする場合があります</strong>。あらかじめご了承ください。</p>
+      <p>また、端末内 OCR の読み取り精度や外部検索結果の内容・正確性については保証いたしかねます。開発者は本アプリの利用により生じた損害について、法令上許容される範囲で責任を負いかねます。</p>
 
-  <h2>4. データの管理と削除</h2>
-  <p>端末内に保存された設定データおよび一時キャッシュ画像は、端末の「設定」画面からのアプリデータ消去、またはアプリのアンインストールによってユーザー自身の操作でいつでも削除できます。</p>
+      <h3>4. データの管理と削除</h3>
+      <p>端末内に保存された設定データおよび一時キャッシュ画像は、端末の「設定」画面からのアプリデータ消去、またはアプリのアンインストールによってユーザー自身の操作でいつでも削除できます。</p>
 
-  <h2>5. お問い合わせ・ポリシーの改定</h2>
-  <p>本ポリシーに関するお問い合わせは <a href="mailto:tadaodev@gmail.com">tadaodev@gmail.com</a> までご連絡ください。本ポリシーは法令改正や機能追加・仕様変更に応じて改定される場合があります。</p>
+      <h3>5. お問い合わせ・ポリシーの改定</h3>
+      <p>本ポリシーに関するお問い合わせは <a href="mailto:tadaodev@gmail.com">tadaodev@gmail.com</a> までご連絡ください。本ポリシーは法令改正や機能追加・仕様変更に応じて改定される場合があります。</p>
+    </section>
+
+    <hr />
+
+    <section id="en" lang="en">
+      <h2>English</h2>
+      <p>This Privacy Policy ("this Policy") describes how developer <strong>tocoon</strong> (operated under <strong>TadaoDev</strong>) handles user information and sets forth important usage notices for the Android XR application <strong>SnapScouter</strong> ("the App"). SnapScouter is a one-time purchase spatial search assistant with no ads and no account registration required.</p>
+
+      <h3>1. Information Processed and Device Permissions</h3>
+      <ol>
+        <li><strong>Camera Frames, Cropped Images &amp; Clipboard (Camera Permission)</strong><br />
+          Camera frames and selected crop images are processed strictly on your device for selection, alignment, and text recognition. They are never automatically uploaded to or collected on any developer-operated server. Images are passed to an external app only when you explicitly choose "Share" or visual search, and that destination service's privacy policy applies.<br />
+          When you share while keywords are entered, the keywords are automatically copied to the system clipboard so you can paste them into the destination search box. Up to the 2 most recent cropped image files are kept temporarily in the app's local cache directory, and older files are automatically deleted.</li>
+        <li><strong>On-Device Text Recognition (Google ML Kit OCR: Japanese, Korean &amp; Latin)</strong><br />
+          Text recognition runs offline using bundled on-device ML Kit OCR models (supporting Japanese, Korean, and Latin scripts including English and French) without sending image data externally. However, as part of library and Google Play services operation, non-image diagnostic and operational telemetry may be sent to Google LLC.<br />
+          For details on how Google handles data, please review the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</li>
+        <li><strong>Voice Data (Microphone Permission)</strong><br />
+          The microphone is used only when you choose voice keyword input. The developer does not record, store, or collect audio. Actual speech recognition is delegated to your device's default speech recognition service (such as Android's built-in <code>SpeechRecognizer</code>), and that service's privacy policy applies.</li>
+        <li><strong>Hand &amp; Head Tracking Information</strong><br />
+          Hand and head tracking signals are used strictly in real time for spatial selection and window placement. They are never recorded or transmitted externally. The App does not request eye-tracking or face-tracking permissions.</li>
+        <li><strong>Text Web Search (Embedded WebView)</strong><br />
+          When you run "Text Web Search," your query is sent to Google Search (<code>https://www.google.com/search</code>) and displayed inside an embedded WebView. JavaScript, DOM storage, and first-party cookies are enabled for display (third-party cookies, local file access, content URI access, and cleartext HTTP traffic are disabled).</li>
+        <li><strong>Local App Settings</strong><br />
+          User preferences—including quick keywords, alignment offsets, panel distance, and control modes—are stored strictly on your device in private app storage. They are excluded from cloud backups and Android 12+ device-to-device (D2D) transfers.</li>
+        <li><strong>Purchases &amp; Billing (Google Play One-Time Purchase)</strong><br />
+          Purchases, refunds, and entitlement checks are managed by Google Play's billing system. The developer never receives or stores credit card numbers or other payment information.</li>
+      </ol>
+
+      <h3>2. Third-Party Sharing</h3>
+      <p>The App does not share personal information with third parties except as required by law, when you explicitly invoke "Share," visual search handoff, or "Text Web Search," or as automatically handled within the scope necessary by your device's default speech recognition service, Google ML Kit, and Google Play.</p>
+
+      <h3>3. Usage Notices &amp; Disclaimers</h3>
+      <p>This App relies on Android XR OS, compatible XR device firmware, external visual-search apps, browsers, and OS sharing behavior. Updates or specification changes to any of these may cause <strong>some or all features—including spatial display, hand/head tracking, camera capture, or external app handoff—to stop working or change behavior without prior notice</strong>.</p>
+      <p>We do not guarantee the accuracy of on-device OCR results or external search results. To the maximum extent permitted by applicable law, the developer is not liable for damages arising from the use of the App.</p>
+
+      <h3>4. Managing and Deleting Local Data</h3>
+      <p>You can delete all stored preferences and temporary cached images at any time by clearing the App's data in your device's Settings or by uninstalling the App.</p>
+
+      <h3>5. Contact &amp; Policy Updates</h3>
+      <p>For questions about this Policy, please contact <strong>tocoon (TadaoDev)</strong> at <a href="mailto:tadaodev@gmail.com">tadaodev@gmail.com</a>. This Policy may be updated from time to time due to legal changes, new features, or specification updates. The latest version will always be posted on this page.</p>
+    </section>
+  </main>
 </body>
 </html>
