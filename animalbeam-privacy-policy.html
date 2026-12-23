@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — AnimalBeam</title>
+  <style>
+    :root {
+      --bg: #070b18;
+      --card: #0e162c;
+      --border: #24384a;
+      --accent: #2df2ff;
+      --mint: #34eab9;
+      --text: #e8f1ff;
+      --muted: #9eb7d8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 64px;
+      background: radial-gradient(circle at top, #10203a 0%, var(--bg) 60%);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+      line-height: 1.75;
+    }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px 28px;
+      box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45);
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 1.7rem;
+      color: #ffffff;
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 12px;
+    }
+    h2 {
+      margin-top: 2rem;
+      font-size: 1.35rem;
+      color: var(--accent);
+    }
+    h3 {
+      margin-top: 1.4rem;
+      font-size: 1.05rem;
+      color: #bfeaff;
+    }
+    .meta {
+      background: rgba(45, 242, 255, 0.08);
+      border-left: 3px solid var(--accent);
+      padding: 12px 16px;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+    .lang-nav {
+      margin-top: 8px;
+      font-size: 0.9rem;
+    }
+    ol, ul { padding-left: 1.4rem; }
+    li { margin-bottom: 10px; }
+    code {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-size: 0.92em;
+      color: var(--mint);
+    }
+    a { color: var(--accent); }
+    hr {
+      border: none;
+      border-top: 1px solid rgba(158, 183, 216, 0.25);
+      margin: 2.5rem 0;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>プライバシーポリシー / Privacy Policy</h1>
+    <div class="meta">
+      <div><strong>アプリ名 / Application:</strong> AnimalBeam</div>
+      <div><strong>開発者 / Developer:</strong> tocoon（運営：TadaoDev）</div>
+      <div><strong>お問い合わせ / Contact:</strong> <a href="mailto:tadaodev@gmail.com">tadaodev@gmail.com</a></div>
+      <div><strong>最終更新日 / Last Updated:</strong> 2026-12-23</div>
+      <div class="lang-nav"><a href="#ja">日本語 (Japanese)</a> / <a href="#en">English</a></div>
+    </div>
+
+    <section id="ja" lang="ja">
+      <h2>日本語 (Japanese)</h2>
+      <p>本プライバシーポリシー（以下「本ポリシー」）は、開発者 <strong>tocoon</strong>（運営：TadaoDev）が提供する Android XR アプリケーション「<strong>AnimalBeam</strong>」（以下「本アプリ」）における利用者情報の取り扱いおよび利用上の注意を定めるものです。本アプリは、アカウント登録不要・広告なしでお使いいただける、端末内完結型の AR 動物フェイスマスクアプリです。</p>
+
+      <h3>1. カメラ映像・端末内顔／表情解析および一時的な外見特徴</h3>
+      <p>カメラ映像は、同梱モデル（MediaPipe Face Landmarker）による端末内でのリアルタイム顔・表情検出および 3D 動物マスク描画のためにのみ使用されます。同一人物のマスクを安定して追従させる目的で、一時的な色情報・幾何特徴（顔の位置・大きさ・簡易カラー特徴等）をメモリ上でのみ算出・保持しますが、これらの情報やカメラ画像・動画がストレージに保存されたり、外部サーバーへ送信・収集されたりすることは一切ありません。</p>
+
+      <h3>2. ハンド・ヘッドトラッキング情報</h3>
+      <p>ハンドトラッキングおよびヘッドトラッキング情報は、空中での照準・ビーム発射操作および空間表示の位置合わせのためにのみリアルタイムで使用し、記録・保存・外部送信は行いません。マイク権限・位置情報権限・アイトラッキング権限は使用しません。</p>
+
+      <h3>3. 通信・匿名診断テレメトリ・広告なし・アカウント不要</h3>
+      <p>本アプリの主要機能（カメラ処理、顔・表情解析、3D レンダリング、効果音再生）はすべてお使いの端末内で完結し、開発者が運営する外部サーバーへカメラ映像や顔情報を送信することはありません。一方、本アプリは <code>INTERNET</code> および <code>ACCESS_NETWORK_STATE</code> 権限を以下の目的に限り保持しています。</p>
+      <ul>
+        <li><strong>Google Play Billing</strong>：任意の応援チップ（消費型アプリ内購入）処理時の Google Play との通信</li>
+        <li><strong>Google MediaPipe Tasks の匿名診断テレメトリ</strong>（<code>transport-backend-cct</code> / Firelog）：カメラ画像や顔ランドマーク等の個人情報を一切含まない、動作・性能に関する匿名の統計データが Google へ送信される場合があります</li>
+      </ul>
+      <p>広告 SDK やサードパーティの行動追跡 SDK は搭載しておらず、アカウント登録も不要です。</p>
+
+      <h3>4. 完全無料・任意の応援チップ（Google Play Billing）</h3>
+      <p>本アプリは<strong>完全無料・広告なし</strong>でダウンロードでき、<strong>全 24 種類の動物すべてを最初から無料</strong>でお楽しみいただけます。開発を応援したい方向けに、Google Play Billing を通じた任意の消費型「応援チップ」を用意しています（地域通貨・税率に応じた現地価格が Google Play の購入画面に表示されます）。応援チップには<strong>特典・機能解放・機能変更などの対価は一切含まれません</strong>。取引処理および不正防止の目的で、端末内で生成した匿名のランダム UUID（<code>obfuscatedAccountId</code>）が Google Play Billing へ送信される場合がありますが、開発者がこれを個人の氏名・アカウント等と紐づけることはありません。返金は Google Play の返金ポリシーに準拠し、決済処理は Google Play ストアを通じて行われるため、開発者がクレジットカード番号等の決済情報を取得・保持することはありません。</p>
+
+      <h3>5. 端末内に保存される設定データと削除方法</h3>
+      <p>表示モード、位置合わせ補正値、マスクサイズ、効果音設定などのアプリ設定データおよび決済用の匿名ランダム ID（<code>obfuscatedAccountId</code>）は、お使いの端末内（アプリ専用領域）にのみ保存されます。本アプリは <code>allowBackup="false"</code> を設定しており、クラウドバックアップおよび端末間データ移行の対象から除外されています。保存データは、端末の「設定」画面からのアプリデータ消去、またはアプリのアンインストールによっていつでも削除できます。</p>
+
+      <h3>6. Android XR OS・デバイスファームウェアに関する免責事項</h3>
+      <p>本アプリは、Android XR OS および対応 XR デバイスのファームウェア仕様に依存しています。これらのアップデートや仕様変更により、空間表示・透過位置合わせ・ハンド／ヘッドトラッキング・カメラ入力などの<strong>一部または全部の機能が予告なく利用できなくなったり、挙動が変更されたりする場合があります</strong>。開発者は本アプリの利用により生じた損害について、法令上許容される範囲で責任を負いかねます。</p>
+
+      <h3>7. 周囲の人（バイスタンダー）への配慮とプライバシー</h3>
+      <p>周囲の人にカメラを向けて本アプリを使用する際は、事前に一声かけて同意を得るなどご配慮ください。本アプリは映像や写真の録画・保存を行わず、マスク追従のための簡易的な色・幾何特徴（顔の位置・大きさ・色ヒストグラム等）は一時的にメモリ上でのみ処理され、外部送信は一切行われません。また、追跡データはアプリ停止時やバックグラウンド移行時に破棄されます。</p>
+
+      <h3>8. お問い合わせ・ポリシーの改定</h3>
+      <p>本ポリシーに関するお問い合わせは <a href="mailto:tadaodev@gmail.com">tadaodev@gmail.com</a> までご連絡ください。本ポリシーは法令改正や機能追加・仕様変更に応じて改定される場合があります。</p>
+    </section>
+
+    <hr />
+
+    <section id="en" lang="en">
+      <h2>English</h2>
+      <p>This Privacy Policy ("this Policy") describes how developer <strong>tocoon</strong> (operated under <strong>TadaoDev</strong>) handles user information and sets forth important usage notices for the Android XR application <strong>AnimalBeam</strong> ("the App"). AnimalBeam is an on-device AR animal face-mask app with no ads and no account registration required.</p>
+
+      <h3>1. Camera Frames, On-Device Face/Expression Analysis &amp; Ephemeral Appearance Features</h3>
+      <p>Camera frames are used strictly on your device with the bundled MediaPipe Face Landmarker model for real-time face/expression detection and 3D animal mask rendering. To keep the same animal mask stably matched to a person across frames, temporary appearance features (such as geometry and color histograms) are computed solely in volatile memory. Camera frames, videos, and appearance features are never saved to storage, uploaded, or collected on any external server.</p>
+
+      <h3>2. Hand &amp; Head Tracking Information</h3>
+      <p>Hand and head tracking signals are used strictly in real time for spatial aiming, beam firing, and alignment. They are never recorded, stored, or transmitted externally. The App does not request microphone, location, or eye-tracking permissions.</p>
+
+      <h3>3. Network Use, Anonymous Telemetry, No Ads &amp; No Account Registration</h3>
+      <p>All core features—camera processing, face and expression tracking, 3D rendering, and sound effects—run locally on your device, and no camera images or facial data are ever sent to developer-operated servers. The App retains <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> permissions solely for:</p>
+      <ul>
+        <li><strong>Google Play Billing</strong>: processing optional consumable support tips via Google Play.</li>
+        <li><strong>Google MediaPipe Tasks anonymous diagnostic telemetry</strong> (<code>transport-backend-cct</code> / Firelog): Google may receive anonymous, non-image performance/diagnostic statistics containing no camera frames, faces, or personal data.</li>
+      </ul>
+      <p>The App contains no advertising SDKs, no third-party ad-tracking SDKs, and requires no account registration.</p>
+
+      <h3>4. Free App &amp; Optional Support Tips (Google Play Billing)</h3>
+      <p>AnimalBeam is <strong>completely free with no ads</strong>, and <strong>all 24 animal masks are unlocked from the start</strong> for every user. For those who wish to support future development, optional consumable support tips are available via Google Play Billing at localized prices displayed on the Google Play purchase screen. Support tips carry <strong>no perks, no unlocks, and no feature changes</strong>. An anonymous, randomly generated UUID (<code>obfuscatedAccountId</code>) created on your device may be sent to Google Play Billing solely for transaction processing and fraud prevention, and is never linked to your personal identity by the developer. Refunds follow Google Play's refund policy. Payments are processed exclusively by Google Play Billing, and the developer never receives or stores credit card numbers or payment details.</p>
+
+      <h3>5. Local Settings Storage &amp; Deletion</h3>
+      <p>Preferences—including display mode, alignment offsets, mask scale, and sound settings—along with the random anonymous billing ID (<code>obfuscatedAccountId</code>) are stored strictly in private app storage on your device. With <code>allowBackup="false"</code>, app data is excluded from cloud backups and device-to-device transfers. You can delete all locally stored data at any time by clearing the App's data in your device Settings or by uninstalling the App.</p>
+
+      <h3>6. Android XR OS &amp; Device Firmware Disclaimer</h3>
+      <p>This App relies on Android XR OS and compatible XR device firmware. OS or firmware updates and specification changes may cause <strong>some or all features—including spatial display, see-through alignment, hand/head tracking, or camera access—to stop working or change behavior without prior notice</strong>. To the maximum extent permitted by applicable law, the developer is not liable for damages arising from the use of the App.</p>
+
+      <h3>7. Bystander Consideration &amp; Privacy</h3>
+      <p>Please ask for consent before pointing the camera at other people. The App does not record or save video or photos. Ephemeral geometry and color-histogram features used to keep animal masks matched to a person exist only temporarily in volatile memory, are never transmitted externally, and are cleared when the App stops or moves to the background.</p>
+
+      <h3>8. Contact &amp; Policy Updates</h3>
+      <p>For questions about this Policy, please contact <strong>tocoon (TadaoDev)</strong> at <a href="mailto:tadaodev@gmail.com">tadaodev@gmail.com</a>. This Policy may be updated from time to time due to legal changes, new features, or specification updates. The latest version will always be posted on this page.</p>
+    </section>
+  </main>
+</body>
+</html>
